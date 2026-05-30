@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>titangrip final </title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!-- Google Font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+<div class="page">
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="logo">TitanGrip</div>
+    <nav class="nav">
+      <a href="#product">Product</a>
+      <a href="#benefits">Benefits</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <button class="nav-cta" onclick="scrollToSection('product')">Shop Now</button>
+  </header>
+
+  <!-- Hero -->
+  <main class="hero" id="product">
+    <div class="hero-copy">
+      <p class="eyebrow">Premium Lifting Hooks</p>
+      <h1>TitanGrip Hooks</h1>
+      <p class="subhead">
+        Stop losing your sets to grip fatigue. Lock in, lift heavier, and isolate your back with pro-grade D-ring lifting hooks.
+      </p>
+
+      <div class="price-row">
+        <span class="price">$39.99</span>
+        <span class="badge">3 colors available</span>
+      </div>
+
+      <div class="color-row">
+        <p class="label">Choose color</p>
+        <div class="color-swatches">
+          <button
+            class="swatch active"
+            data-color="Red"
+            data-img="https://i.ibb.co/qS059r6/Gemini-Generated-Image-9q6qb89q6qb89q6q.png">
+          </button>
+          <button
+            class="swatch"
+            data-color="White"
+            data-img="https://i.ibb.co/DD59V4RR/Gemini-Generated-Image-ofsr8gofsr8gofsr.png">
+          </button>
+          <button
+            class="swatch"
+            data-color="Green"
+            data-img="https://i.ibb.co/rRC7V0vj/Gemini-Generated-Image-knk7foknk7foknk7.png">
+          </button>
+        </div>
+        <p class="selected-color">Selected: <span id="selectedColorLabel">Red</span></p>
+      </div>
+
+      <div class="cta-row">
+        <button class="btn primary" id="addToCartBtn">Add to Cart</button>
+        <button class="btn secondary" id="buyNowBtn">Buy It Now</button>
+      </div>
+
+      <ul class="hero-bullets">
+        <li>Secure D-ring integrated hooks for maximum pulling power</li>
+        <li>Soft-touch cotton wrist wraps for comfort and stability</li>
+        <li>Perfect for heavy rows, pulldowns, and deadlifts</li>
+      </ul>
+
+      <p class="hero-note">
+        Free shipping on orders over $75. 30-day no-questions-asked return policy.
+      </p>
+    </div>
+
+    <div class="hero-media">
+      <div class="product-image-frame">
+        <img
+          id="mainProductImage"
+          src="https://i.ibb.co/qS059r6/Gemini-Generated-Image-9q6qb89q6qb89q6q.png"
+          alt="TitanGrip Hooks in red"
+        />
+      </div>
+
+      <div class="thumb-row">
+        <img
+          class="thumb active"
+          data-color="Red"
+          data-img="https://i.ibb.co/qS059r6/Gemini-Generated-Image-9q6qb89q6qb89q6q.png"
+          src="https://i.ibb.co/qS059r6/Gemini-Generated-Image-9q6qb89q6qb89q6q.png"
+          alt="TitanGrip Hooks red thumb"
+        />
+        <img
+          class="thumb"
+          data-color="White"
+          data-img="https://i.ibb.co/DD59V4RR/Gemini-Generated-Image-ofsr8gofsr8gofsr.png"
+          src="https://i.ibb.co/DD59V4RR/Gemini-Generated-Image-ofsr8gofsr8gofsr.png"
+          alt="TitanGrip Hooks white thumb"
+        />
+        <img
+          class="thumb"
+          data-color="Green"
+          data-img="https://i.ibb.co/rRC7V0vj/Gemini-Generated-Image-knk7foknk7foknk7.png"
+          src="https://i.ibb.co/rRC7V0vj/Gemini-Generated-Image-knk7foknk7foknk7.png"
+          alt="TitanGrip Hooks green thumb"
+        />
+      </div>
+
+      <div class="info-card">
+        <p class="info-title">Why TitanGrip?</p>
+        <p class="info-text">
+          Traditional straps slip when the weight gets serious. TitanGrip’s hook design transfers load away from your fingers so you can go past failure safely.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Benefits -->
+  <section class="section" id="benefits">
+    <h2>Built to Dominate Your Pull Days</h2>
+    <p class="section-sub">
+      Every detail of TitanGrip Hooks is dialed in to help you lift heavier, safer, and with more focus on the muscles that matter.
+    </p>
+
+    <div class="benefit-grid">
+      <article class="benefit-card">
+        <h3>Eliminate Grip Failure</h3>
+        <p>
+          The steel hook locks onto the bar or handle so your fingers aren’t the weak link on heavy sets.
+        </p>
+      </article>
+
+      <article class="benefit-card">
+        <h3>Isolate Your Lats</h3>
+        <p>
+          Shift more workload into your back and away from your forearms on rows, pulldowns, and rack pulls.
+        </p>
+      </article>
+
+      <article class="benefit-card">
+        <h3>Secure Wrist Wraps</h3>
+        <p>
+          Soft, durable cotton with reinforced stitching keeps the hooks locked in without cutting into your skin.
+        </p>
+      </article>
+
+      <article class="benefit-card">
+        <h3>Fast On, Fast Off</h3>
+        <p>
+          Quick-adjust design lets you strap in and out between sets without slowing your workout down.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section" id="reviews">
+    <h2>Lifters Who Use TitanGrip</h2>
+    <p class="section-sub">
+      Real athletes, real numbers. TitanGrip Hooks are built for anyone chasing PRs on pull days.
+    </p>
+
+    <div class="review-grid">
+      <article class="review">
+        <p class="stars">★★★★★</p>
+        <p class="quote">
+          “My deadlifts went up instantly. I don’t lose sets to my grip anymore.”
+        </p>
+        <p class="author">– Chris, powerlifter</p>
+      </article>
+
+      <article class="review">
+        <p class="stars">★★★★★</p>
+        <p class="quote">
+          “Perfect for lat days. My forearms don’t gas out before my back now.”
+        </p>
+        <p class="author">– Jenny, physique athlete</p>
+      </article>
+
+      <article class="review">
+        <p class="stars">★★★★☆</p>
+        <p class="quote">
+          “Hooks feel solid and comfortable. Definitely worth it for heavy pulls.”
+        </p>
+        <p class="author">– Mark, weekend lifter</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <h2>FAQ</h2>
+    <div class="faq-grid">
+      <article class="faq-item">
+        <h3>What exercises are TitanGrip Hooks for?</h3>
+        <p>
+          Any pull movement where grip limits you: deadlifts, rows, pulldowns, rack pulls, and machine work.
+        </p>
+      </article>
+
+      <article class="faq-item">
+        <h3>Will they fit my wrists?</h3>
+        <p>
+          TitanGrip Hooks are designed with an adjustable wrap that fits most wrist sizes securely.
+        </p>
+      </article>
+
+      <article class="faq-item">
+        <h3>How do I care for them?</h3>
+        <p>
+          Wipe down the hooks after training and let the wraps air dry. Do not machine wash or dry.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>TitanGrip Hooks &copy; 2026. All rights reserved.</p>
+    <p class="footer-note">
+      This is a demo landing page. Connect your real checkout or store to start selling.
+    </p>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="cart-close" id="closeCartBtn">&times;</button>
+    </div>
+    <div class="cart-body">
+      <div class="cart-item">
+        <div class="cart-item-main">
+          <p class="cart-item-name">TitanGrip Hooks</p>
+          <p class="cart-item-meta">
+            <span id="cartColorLabel">Red</span> • One size
+          </p>
+        </div>
+        <div class="cart-item-qty">
+          <button id="qtyMinus">-</button>
+          <span id="qtyLabel">1</span>
+          <button id="qtyPlus">+</button>
+        </div>
+      </div>
+      <div class="cart-summary">
+        <p><span>Subtotal</span><span id="cartSubtotal">$39.99</span></p>
+        <p class="cart-note">Taxes and shipping calculated at checkout.</p>
+      </div>
+    </div>
+    <div class="cart-footer">
+      <button class="btn primary full" id="checkoutBtn">Go to Checkout</button>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
